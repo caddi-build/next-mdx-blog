@@ -1,0 +1,10 @@
+{
+  "slug": "next-mdx-blog",
+  "name": "Next.js MDX Blog",
+  "description": "Tailwind-styled Next.js 15 blog with tags, client-side search, RSS feed, and newsletter signup.",
+  "framework": "next",
+  "tags": ["blog", "mdx", "tailwind", "next"],
+  "features": ["mdx-posts", "tags", "search", "rss", "newsletter-form", "pinpoints"],
+  "previewUrl": "https://placeholder.caddi.build/templates/next-mdx-blog.png",
+  "githubRepo": "caddi-build/next-mdx-blog"
+}
